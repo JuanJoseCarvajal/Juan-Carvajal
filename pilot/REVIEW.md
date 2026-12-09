@@ -10,6 +10,7 @@
 - Desktop: section navigation, career accordion, internal scrolling with title pinned, certifications 01→02, projects 01→02, Advarra entry from slider.
 - Case flow: contextual stage jump, token overlay, Escape closes and restores focus, ES→EN preserves #stage-3, back to English home.
 - Mobile 390×844: menu opens/closes through a section link, service CTA preselects Design systems, invalid contact submission is blocked, light theme. All 16 case routes render their H1, four process stages and overlay without page-level horizontal overflow. No captured console errors.
+- Contact script executed in isolation in ES/EN: correct brief text and focus, mailto recipient/subject/body encoding, clipboard action. No email application or external transmission.
 - Full-resolution images retain source proportions; 69 image sources with responsive variants.
 
 ## Limits
