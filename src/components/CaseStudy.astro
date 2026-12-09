@@ -1,28 +1,45 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import ProjectVisual from './ProjectVisual.astro';
-import {copy, type Locale} from '../data/i18n';
+import {copy,type Locale} from '../data/i18n';
 import {localizedProjects} from '../data/projects';
+import processData from '../data/process.json';
 import {Image} from 'astro:assets';
-const assets = import.meta.glob<{default: ImageMetadata}>('../assets/projects/*', {eager:true});
+const assets=import.meta.glob<{default:ImageMetadata}>(['../assets/projects/*','!../assets/projects/*-editorial.png'],{eager:true});
 const {index,lang='es'}=Astro.props as {index:number;lang:Locale};
-const es=lang==='es'; const t=copy[lang]; const base=es?'':'/en';
-const projects=localizedProjects(lang); const project=projects[index]; const other=(index+1)%projects.length;
+const es=lang==='es';const t=copy[lang];const base=es?'':'/en';const projects=localizedProjects(lang);const project=projects[index];const next=projects[(index+1)%projects.length];
+const process=processData[project.slug as keyof typeof processData];
+const asset=(name:string)=>assets['../assets/projects/'+name].default;
 ---
-<Layout lang={lang} title={`${project.title} — Juan Carvajal`} description={project.shortDescription} alternate={`${es?'/en':''}/work/${project.slug}/`}>
-  <article class="case-page wrap">
-    <a class="text-link case-back" href={`${base}/#work`}>{t.back}</a>
-    <div class="case-heading"><span class="eyebrow">{project.client} / {project.category}</span><h1>{project.title}</h1><p>{project.shortDescription}</p><div class="case-tags"><span>{project.role}</span><span>Juan Carvajal</span></div></div>
-    <ProjectVisual index={index} lang={lang} image={project.cover} alt={project.title} eager={true}/>
-    <div class="case-context"><div><span class="eyebrow">{es?'EL PUNTO DE PARTIDA':'THE STARTING POINT'}</span><h2>{project.client}</h2></div><div><p>{project.context}</p></div></div>
-    <div class="case-body"><aside><span class="eyebrow">{t.overview}</span><nav aria-label={es?'Contenido del caso':'Case contents'}><a href="#challenge">01 / {t.challenge}</a><a href="#solution">02 / {t.solution}</a><a href="#decisions">03 / {es?'Decisiones':'Decisions'}</a><a href="#impact">04 / {t.impact}</a></nav></aside><div>
-      <section id="challenge"><span class="eyebrow">01</span><h2>{t.challenge}</h2><p>{project.challenge}</p></section>
-      <section id="solution"><span class="eyebrow">02</span><h2>{t.solution}</h2><p>{project.solution}</p></section>
-      <section id="decisions" class="design-decisions"><span class="eyebrow">03</span><h2>{es?'Decisiones que hacen la diferencia':'Decisions that make the difference'}</h2>{project.decisions.map((text,i)=><article><span class="decision-number">0{i+1}</span><p>{text}</p></article>)}</section>
-      <section id="impact" class="impact-panel"><span class="eyebrow">04 / {t.impact}</span><h2>{project.outcome}</h2><p>{project.impact}</p></section>
-    </div></div>
-    <div class="case-gallery"><div class="eyebrow">{es?'MATERIAL DEL CASO · ABRE LAS IMÁGENES PARA VER EL DETALLE':'CASE MATERIAL · OPEN IMAGES TO VIEW DETAILS'}</div><div class="gallery-grid">{project.images.map(([src,esAlt,enAlt])=><figure><a href={assets[`../assets/projects/${src}`].default.src} target="_blank" rel="noopener" aria-label={`${es?'Ampliar':'Enlarge'}: ${es?esAlt:enAlt}`}><Image src={assets[`../assets/projects/${src}`].default} alt={es?esAlt:enAlt} widths={[480,960]} sizes="(max-width:760px) 100vw, 50vw" format="webp" loading="lazy"/></a><figcaption>{es?esAlt:enAlt}</figcaption></figure>)}</div></div>
-    <p><a class="text-link" href={`/legacy/${project.source}`}>{es ? 'Consultar el caso original completo y todos sus materiales' : 'Read the complete original case and all supporting materials'}</a></p>
-    <div class="case-contact"><h2>{t.related}</h2><a class="button primary" href={`${base}/#contact`}>{t.relatedCta}</a></div><a class="next-project" href={`${base}/work/${projects[other].slug}/`}><span class="eyebrow">{t.next}</span><strong>{projects[other].title}</strong><span aria-hidden="true">+</span></a>
-  </article>
+<Layout dedicated lang={lang} title={project.client+' — '+project.title+' — Juan Carvajal'} description={project.shortDescription} alternate={(es?'/en':'')+'/work/'+project.slug+'/'}>
+  <nav class="case-navigation" aria-label={es?'Etapas del caso':'Case stages'}><a class="context-home" href={base+'/'}>← {es?'Volver al inicio':'Back to home'}</a><div class="context-stages">{process.stages.map((stage,i)=><a href={'#stage-'+(i+1)} data-stage-link={'stage-'+(i+1)}><span>0{i+1}</span>{stage[lang]}</a>)}<a href="#impact">{t.impact} ↗</a></div></nav>
+<article class="case-page">
+  <header class="case-heading wrap">
+    <div class="section-kicker"><span>{project.client}</span><span>0{index+1} / 07</span></div>
+    <span class="eyebrow copper">{project.category}</span><h1 data-reveal>{project.title}</h1><p class="lead">{project.shortDescription}</p>
+    <div class="case-facts"><div><span>{es?'CONTRIBUCIÓN':'CONTRIBUTION'}</span><strong>{project.role}</strong></div><div><span>{es?'ENFOQUE':'FOCUS'}</span><strong>{project.category}</strong></div><div><span>{es?'RESULTADO DOCUMENTADO':'DOCUMENTED OUTCOME'}</span><strong>{project.outcome}</strong></div></div>
+    <ProjectVisual index={index} image={project.cover} alt={project.title} eager/>
+  </header>
+  <div class="case-context wrap"><div><span class="eyebrow copper">{es?'EL PUNTO DE PARTIDA':'THE STARTING POINT'}</span><h2>{es?'Hacer visible':'Make the problem'}<br/><em>{es?'el problema.':'visible.'}</em></h2></div><div><p class="lead">{project.context}</p><h3>{t.challenge}</h3><p>{project.challenge}</p><h3>{es?'La dirección de trabajo':'The direction of work'}</h3><p>{project.solution}</p></div></div>
+  <div class="case-process wrap">
+    <div class="process-intro"><span class="eyebrow">{es?'DEL CONTEXTO A LA ENTREGA':'FROM CONTEXT TO DELIVERY'}</span><p>{es?'Una lectura del proceso a través de sus artefactos originales. Amplía cada pieza para explorar los detalles.':'A reading of the process through its original artifacts. Enlarge each piece to explore the details.'}</p></div>
+    {process.stages.map((stage,i)=><section class="case-stage" id={'stage-'+(i+1)} data-case-stage>
+      <div class="stage-heading"><div class="stage-ordinal" aria-hidden="true">0{i+1}</div><div><h2>{stage[lang]}</h2><p>{es?stage.textEs:stage.textEn}</p></div></div>
+      <div class="stage-artifacts">{stage.files.map(([file,esAlt,enAlt],j)=><figure class="artifact">
+        <div class="artifact-label"><span>0{i+1}.{j+1} / {es?esAlt:enAlt}</span><span>{es?'ARTEFACTO ORIGINAL':'ORIGINAL ARTIFACT'}</span></div>
+        <a href={asset(file).src} class="artifact-open" data-lightbox data-caption={es?esAlt:enAlt} aria-label={(es?'Ampliar: ':'Enlarge: ')+(es?esAlt:enAlt)}>
+          <Image src={asset(file)} alt={es?esAlt:enAlt} widths={[480,960,1440]} sizes="(max-width:760px) 94vw, 85vw" format="webp" loading="lazy"/><span class="enlarge-mark" aria-hidden="true">↗</span>
+        </a><figcaption><span>{es?esAlt:enAlt}</span><span class="artifact-note">{es?'Ver en overlay':'View in overlay'}</span></figcaption>
+      </figure>)}</div>
+    </section>)}
+  </div>
+  <section class="case-outcome wrap" id="impact"><div class="section-kicker"><span>{es?'DECISIONES E IMPACTO':'DECISIONS & IMPACT'}</span><span>∴</span></div><div class="outcome-grid"><div><h2>{project.outcome}</h2><p class="lead">{project.impact}</p></div><div class="decision-list">{project.decisions.map((decision,i)=><article><span>0{i+1}</span><p>{decision}</p></article>)}</div></div></section>
+  {process.archive.length>0&&<details class="source-archive wrap"><summary>{es?'Explorar material complementario':'Explore supporting material'} <span>{process.archive.length} {es?'artefactos':'artifacts'} ＋</span></summary><div class="archive-grid">{process.archive.map(file=><div class="archive-item"><a href={asset(file).src} class="archive-open" data-lightbox data-caption={es?'Material complementario: '+file:'Supporting material: '+file}><Image src={asset(file)} alt={es?'Material complementario: '+file:'Supporting material: '+file} width={480} format="webp" loading="lazy"/><span>{file}</span></a></div>)}</div></details>}
+  <section class="case-contact wrap"><div><span class="eyebrow copper">{es?'¿Y TU SIGUIENTE RETO?':'YOUR NEXT CHALLENGE?'}</span><h2>{t.related}</h2></div><a class="button primary" href={base+'/#contact'}>{t.relatedCta}<span aria-hidden="true">↗</span></a></section>
+  <a class="next-project wrap" href={base+'/work/'+next.slug+'/'}><span class="eyebrow">{t.next} / {next.client}</span><strong>{next.title}</strong><span aria-hidden="true">↗</span></a>
+</article>
+<dialog class="image-dialog" aria-label={es?'Vista ampliada del artefacto':'Enlarged artifact view'}>
+<div class="image-dialog-toolbar"><span id="image-caption"></span><span class="overlay-note">{es?'Artefacto ampliado':'Enlarged artifact'}</span><button class="image-close">{es?'Cerrar':'Close'} ×</button></div>
+  <div class="image-dialog-content"><img id="image-full" alt=""/></div>
+</dialog>
 </Layout>
