@@ -1,0 +1,11 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {createRequire} from 'node:module';
+import {resolve} from 'node:path';
+const ds=process.env.ARKANSDS_DIR;
+if(!ds)throw Error('Set ARKANSDS_DIR to the pinned ArkansDS checkout.');
+const css=['light','dark'].map(mode=>readFileSync(resolve(ds,`core/tokens/build/skd/${mode}-standard-comfortable.css`),'utf8').replaceAll('data-brand="skd"','data-brand="juan-carvajal"')).join('\n');
+mkdirSync('public/images',{recursive:true});
+writeFileSync('public/arkans-theme.css',readFileSync(resolve(ds,'core/tokens/build/global.css'),'utf8')+'\n'+css+'\n'+readFileSync('src/brand.css','utf8'));
+const sharp=createRequire(resolve(process.env.ASSET_RUNTIME||'../package.json'))('sharp');
+for(const file of ['MacBook.png','Process.png','Goal.png','intro.jpg'])for(const width of [480,960,1440])await sharp('../src/assets/projects/'+file).resize({width,withoutEnlargement:true}).webp({quality:85}).toFile(`public/images/${file}-${width}.webp`);
+console.log('Prepared 12 responsive images and the isolated pilot theme.');

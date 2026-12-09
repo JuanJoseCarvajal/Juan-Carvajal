@@ -1,0 +1,8 @@
+/* Experimental consumer-side adapter. Not a registered ArkansDS brand or a change to its contract.
+   Inherits the orange reference theme; only standard contrast is exposed in this pilot. */
+[data-brand="juan-carvajal"][data-color-scheme="light"][data-contrast="standard"][data-density="comfortable"]{--ark-color-bg-canvas:#f5f3ee;--ark-color-bg-surface:#fff;--ark-color-bg-surface-raised:#fff;--ark-color-bg-overlay:#fff}
+[data-brand="juan-carvajal"][data-color-scheme="dark"][data-contrast="standard"][data-density="comfortable"]{--ark-color-bg-canvas:#141414;--ark-color-bg-surface:#000;--ark-color-bg-surface-raised:#141414;--ark-color-bg-overlay:#141414}
+
+[data-brand="juan-carvajal"][data-color-scheme][data-contrast="standard"][data-density="comfortable"]{--ark-color-action-primary-bg:#ff6a1a;--ark-color-action-primary-bg-hover:#ff803f;--ark-color-action-primary-bg-active:#ff914f;--ark-color-action-primary-text:#171a14}
+[data-brand="juan-carvajal"][data-color-scheme="light"][data-contrast="standard"][data-density="comfortable"]{--ark-color-action-secondary-text:#b83c00}
+[data-brand="juan-carvajal"][data-color-scheme="dark"][data-contrast="standard"][data-density="comfortable"]{--ark-color-action-secondary-text:#ff8a46}
