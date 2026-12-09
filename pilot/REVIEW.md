@@ -1,24 +1,17 @@
-# Pilot review — 2026-12-09
+# Full portfolio pilot review — 2026-12-09
 
-## Implemented
+18 complete static routes: home and eight case studies in Spanish/English. Original portfolio markup/styles ported to React. Advarra adds five actual Figma exports and user-supplied role copy. Main and production root remain outside the deployment scope.
 
-React + Vite, with static HTML prerendered for four routes. Real ArkansDS Button, LinkButton, Switch and Dialog imports; an isolated experimental Juan Carvajal theme. Experience keeps its heading visible while its nine entries scroll independently. Carnival retains four original process artifacts, contextual navigation, a modal image viewer, ES/EN and theme persistence.
+## Checks completed
 
-## Verification performed
+- TypeScript and production client/SSR builds pass. No missing-key warnings.
+- Route checker: 18 pages, one H1 each, noindex, every internal URL/anchor/image/script/style/PDF resolves inside the pilot.
+- Geometry comparison at 1280×800 against the Astro reference: header 73.640625px, hero H1 186.53125px, Experience heading 176.359375px and content region 465.640625px match; inspected text colors and font sizes match. All seven sections equal viewport height.
+- Desktop: section navigation, career accordion, internal scrolling with title pinned, certifications 01→02, projects 01→02, Advarra entry from slider.
+- Case flow: contextual stage jump, token overlay, Escape closes and restores focus, ES→EN preserves #stage-3, back to English home.
+- Mobile 390×844: menu opens/closes through a section link, service CTA preselects Design systems, invalid contact submission is blocked, light theme. All 16 case routes render their H1, four process stages and overlay without page-level horizontal overflow. No captured console errors.
+- Full-resolution images retain source proportions; 69 image sources with responsive variants.
 
-- ArkansDS token build and generated component styles succeeded at the pinned source commit. Upstream validation: 2,176 contrast checks, no failures. This result covers the upstream themes, not the experimental overrides.
-- Pilot build and TypeScript checks pass. All four HTML routes contain the page content before JavaScript runs and carry noindex/nofollow.
-- Browser: expanded an Experience item; scrolled the timeline while the heading stayed at y=207 on desktop and y=163.5 at 390×844. No horizontal page overflow at that mobile size.
-- Browser: switched light→dark, navigated to Carnival, followed contextual section navigation, opened an original artifact, closed with Escape and verified focus returned to its trigger. Switched to English and returned to English Experience. No captured console errors during the case navigation check.
-- Experimental text pairs: primary button text/orange 6.14:1; accent text/white 5.70:1; accent text/black 8.98:1. These are targeted checks, not a complete accessibility audit.
-- Built client JavaScript: 118,989 bytes gzip in this iteration. Complete static preview: 1,464,005 bytes, including all responsive image sizes and fonts. These are artifact sizes, not Core Web Vitals measurements.
+## Limits
 
-## Follow-up before deciding a full migration
-
-1. Review this preview with the owner before adding more sections.
-2. Split case/modal code by route and compare performance against the existing Astro site under the same network/device conditions. React adds client runtime cost; no performance improvement is claimed.
-3. Register a real Juan Carvajal brand through ArkansDS's contract and validation workflow. The consumer adapter is deliberately temporary and does not expose high contrast or compact density.
-4. Run manual VoiceOver/Safari and real touch-device checks; browser viewport emulation is not a substitute.
-5. Add production SEO metadata, image dimension manifests to reserve layout space, full content migration, and navigation between every case only if the migration is approved.
-
-The production root and main are outside the pilot. No central ArkansDS change or package publication is part of this experiment.
+Native mailto contact preserves the existing flow; no actual email is sent by the test. Real-device Safari, VoiceOver and a formal accessibility/performance audit have not been run. Component-wide ArkansDS adoption is not part of this visual-parity port; its isolated token adapter remains available and primary actions use it. No claim of pixel-diff equivalence across every viewport is made.

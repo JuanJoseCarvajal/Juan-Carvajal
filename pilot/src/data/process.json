@@ -1,0 +1,552 @@
+{
+  "carnival": {
+    "stages": [
+      {
+        "es": "Comprender el recorrido",
+        "en": "Understand the journey",
+        "textEs": "El material de investigación conecta actividades y puntos de contacto. Es la base para mirar el pedido como un recorrido completo.",
+        "textEn": "Research material connects activities and touchpoints: a foundation for considering an order as a complete journey.",
+        "files": [
+          [
+            "Process.png",
+            "Investigación y mapas del proceso",
+            "Research and process maps"
+          ]
+        ]
+      },
+      {
+        "es": "Alinear los puntos de contacto",
+        "en": "Align the touchpoints",
+        "textEs": "La composición desktop y móvil muestra cómo la dirección visual acompaña las necesidades de reserva y compra.",
+        "textEn": "The desktop and mobile composition shows how the visual direction supports booking and purchase needs.",
+        "files": [
+          [
+            "Goal.png",
+            "Dirección de experiencia y componentes",
+            "Experience direction and components"
+          ]
+        ]
+      },
+      {
+        "es": "Construir un lenguaje común",
+        "en": "Build a shared language",
+        "textEs": "El sistema HUB documenta tipografía, iconografía y color. Este artefacto muestra la base visual del ecosistema.",
+        "textEn": "The HUB system documents typography, iconography and color. This artifact shows the ecosystem’s visual foundation.",
+        "files": [
+          [
+            "intro.jpg",
+            "Fundamentos del sistema HUB",
+            "HUB system foundations"
+          ]
+        ]
+      },
+      {
+        "es": "Conectar interfaz y especificación",
+        "en": "Connect interface and specification",
+        "textEs": "La búsqueda de pedidos, carga masiva y referencias de tokens hacen explícita la relación entre componentes y comportamiento.",
+        "textEn": "Order search, bulk upload and token references make the relationship between components and behavior explicit.",
+        "files": [
+          [
+            "MacBook.png",
+            "Gestión de pedidos y tokens",
+            "Order management and tokens"
+          ]
+        ]
+      }
+    ],
+    "archive": []
+  },
+  "disney": {
+    "stages": [
+      {
+        "es": "Entender roles y preguntas",
+        "en": "Understand roles and questions",
+        "textEs": "El mapa del ecosistema y la guía de entrevistas ayudan a alinear perspectivas antes de definir las interfaces.",
+        "textEn": "The ecosystem map and interview guide help align perspectives before defining interfaces.",
+        "files": [
+          [
+            "Disney-01.png",
+            "Mapa del ecosistema",
+            "Ecosystem map"
+          ],
+          [
+            "Disney-02.png",
+            "Guía de entrevistas",
+            "Interview guide"
+          ]
+        ]
+      },
+      {
+        "es": "Dar estructura al trabajo",
+        "en": "Structure the work",
+        "textEs": "Los flujos de xStreams y sus wireframes conectan acciones, navegación y pantallas antes del refinamiento visual.",
+        "textEn": "xStreams flows and wireframes connect actions, navigation and screens before visual refinement.",
+        "files": [
+          [
+            "Disney_Flows_01.png",
+            "Flujo de xStreams",
+            "xStreams flow"
+          ],
+          [
+            "Disney_Flows_02.png",
+            "Wireframes anotados",
+            "Annotated wireframes"
+          ]
+        ]
+      },
+      {
+        "es": "Definir las reglas compartidas",
+        "en": "Define shared rules",
+        "textEs": "Color y tipografía se documentan como decisiones reutilizables en distintas aplicaciones y temas.",
+        "textEn": "Color and typography are documented as reusable decisions across applications and themes.",
+        "files": [
+          [
+            "Disney_DS_01.png",
+            "Paleta y tokens de color",
+            "Palette and color tokens"
+          ],
+          [
+            "Disney_DS_02.png",
+            "Tipografía desktop · tema oscuro",
+            "Desktop typography · dark theme"
+          ]
+        ]
+      },
+      {
+        "es": "Hacer el diseño implementable",
+        "en": "Make the design implementable",
+        "textEs": "Las retículas responsive y el flujo de creación de procesadores documentan adaptación, estados y continuidad de la tarea.",
+        "textEn": "Responsive grids and the processor-creation flow document adaptation, states and task continuity.",
+        "files": [
+          [
+            "Disney_Handoff_01.png",
+            "Retículas responsive",
+            "Responsive grids"
+          ],
+          [
+            "Disney_Handoff_03.png",
+            "Flujo y especificaciones de entrega",
+            "Flow and handoff specifications"
+          ]
+        ]
+      }
+    ],
+    "archive": [
+      "Disney-03.png",
+      "Disney_DS_03.png",
+      "Disney_DS_04.png",
+      "Disney_DS_05.png",
+      "Disney_Flows_03.png",
+      "Disney_Handoff_02.png"
+    ]
+  },
+  "buildinglink": {
+    "stages": [
+      {
+        "es": "Mapear la plataforma actual",
+        "en": "Map the current platform",
+        "textEs": "La arquitectura distingue las tareas del personal y de los residentes. Hace visibles las dependencias de la plataforma antes de su evolución.",
+        "textEn": "The architecture distinguishes staff and resident tasks, making platform dependencies visible before its evolution.",
+        "files": [
+          [
+            "Info_Archi-02.png",
+            "Arquitectura · personal",
+            "Architecture · staff"
+          ],
+          [
+            "Info_Archi-04.png",
+            "Arquitectura · residentes",
+            "Architecture · residents"
+          ]
+        ]
+      },
+      {
+        "es": "Hacer visibles los recorridos",
+        "en": "Make journeys visible",
+        "textEs": "El registro de mascotas y la biblioteca de documentos muestran cómo se descomponen funcionalidades existentes en tareas y decisiones.",
+        "textEn": "Pet registration and the document library show how existing functionality is broken down into tasks and decisions.",
+        "files": [
+          [
+            "User_Flows-02.png",
+            "Registro de mascotas",
+            "Pet registration"
+          ],
+          [
+            "User_Flows-05.png",
+            "Biblioteca · añadir documento",
+            "Library · add document"
+          ]
+        ]
+      },
+      {
+        "es": "Priorizar las fricciones",
+        "en": "Prioritize friction",
+        "textEs": "Las anotaciones del login y del dashboard sitúan los hallazgos en su contexto. La severidad orienta la conversación sobre qué resolver primero.",
+        "textEn": "Login and dashboard annotations place findings in context. Severity supports the conversation about what to address first.",
+        "files": [
+          [
+            "UI_Audit-04.png",
+            "Auditoría del acceso",
+            "Login audit"
+          ],
+          [
+            "UI_Audit-05.png",
+            "Auditoría del dashboard",
+            "Dashboard audit"
+          ]
+        ]
+      },
+      {
+        "es": "Documentar accesibilidad",
+        "en": "Document accessibility",
+        "textEs": "Los ejemplos de texto alternativo y subtítulos relacionan criterios de accesibilidad con contenido e implementación.",
+        "textEn": "Alternative-text and caption examples connect accessibility criteria with content and implementation.",
+        "files": [
+          [
+            "Accesibility-04.png",
+            "Revisión de texto alternativo",
+            "Alternative-text review"
+          ],
+          [
+            "Accesibility-05.png",
+            "Revisión de subtítulos",
+            "Caption review"
+          ]
+        ]
+      }
+    ],
+    "archive": [
+      "BuildingLink.png",
+      "Info_Archi-01.png",
+      "Info_Archi-03.png",
+      "User_Flows-01.png",
+      "User_Flows-03.png",
+      "User_Flows-04.png",
+      "User_Flows-06.png",
+      "UI_Audit-01.png",
+      "UI_Audit-02.png",
+      "UI_Audit-03.png",
+      "UI_Audit-06.png",
+      "Accesibility-01.png",
+      "Accesibility-02.png",
+      "Accesibility-03.png",
+      "Accesibility-06.png"
+    ]
+  },
+  "brainshark": {
+    "stages": [
+      {
+        "es": "Reconocer la fragmentación",
+        "en": "Recognize fragmentation",
+        "textEs": "La interfaz previa permite situar el problema de navegación y consistencia descrito en el caso.",
+        "textEn": "The earlier interface places the case’s navigation and consistency problem in context.",
+        "files": [
+          [
+            "problema.png",
+            "Interfaz de partida",
+            "Starting interface"
+          ]
+        ]
+      },
+      {
+        "es": "Entender a quienes aprenden",
+        "en": "Understand the learners",
+        "textEs": "Los perfiles organizan necesidades y tareas de los usuarios, conectando investigación y decisiones de producto.",
+        "textEn": "Profiles organize user needs and tasks, connecting research with product decisions.",
+        "files": [
+          [
+            "Personas.png",
+            "Perfiles y necesidades",
+            "Profiles and needs"
+          ]
+        ]
+      },
+      {
+        "es": "Organizar el acceso al contenido",
+        "en": "Organize content access",
+        "textEs": "La arquitectura representa las relaciones entre áreas y contenidos que sostienen la experiencia de aprendizaje.",
+        "textEn": "The architecture represents the relationships between areas and content supporting the learning experience.",
+        "files": [
+          [
+            "AI.png",
+            "Arquitectura de información",
+            "Information architecture"
+          ]
+        ]
+      },
+      {
+        "es": "Conectar web y móvil",
+        "en": "Connect web and mobile",
+        "textEs": "La biblioteca web y las pantallas móviles muestran la dirección final de navegación y acceso a materiales.",
+        "textEn": "The web library and mobile screens show the final direction for navigation and access to materials.",
+        "files": [
+          [
+            "hd-mocks.png",
+            "Biblioteca web",
+            "Web library"
+          ],
+          [
+            "app.png",
+            "Experiencia móvil",
+            "Mobile experience"
+          ]
+        ]
+      }
+    ],
+    "archive": [
+      "BrainShark.png"
+    ]
+  },
+  "yuxi-global": {
+    "stages": [
+      {
+        "es": "Leer el punto de partida",
+        "en": "Read the starting point",
+        "textEs": "La presencia anterior permite observar la distancia entre la oferta de servicios y su expresión digital.",
+        "textEn": "The previous presence provides context for the gap between the service offering and its digital expression.",
+        "files": [
+          [
+            "Yuxi_pasific_Web.png",
+            "Presencia digital anterior",
+            "Previous digital presence"
+          ]
+        ]
+      },
+      {
+        "es": "Alinear la identidad",
+        "en": "Align the identity",
+        "textEs": "La evolución de Yuxi Pacific a Yuxi Global enmarca la nueva dirección de marca.",
+        "textEn": "The evolution from Yuxi Pacific to Yuxi Global frames the new brand direction.",
+        "files": [
+          [
+            "logos_yuxi.png",
+            "Evolución de la identidad",
+            "Identity evolution"
+          ]
+        ]
+      },
+      {
+        "es": "Ordenar la propuesta",
+        "en": "Organize the proposition",
+        "textEs": "La navegación da un lugar claro a servicios, carreras y contenidos, conectando negocio y talento.",
+        "textEn": "Navigation gives services, careers and content a clear place, connecting business and talent.",
+        "files": [
+          [
+            "IA_Yuxi.png",
+            "Navegación propuesta",
+            "Proposed navigation"
+          ]
+        ]
+      },
+      {
+        "es": "Expresar el nuevo ecosistema",
+        "en": "Express the new ecosystem",
+        "textEs": "La página final reúne la propuesta de servicios y la narrativa de marca en una experiencia continua.",
+        "textEn": "The final page brings the service proposition and brand narrative into one continuous experience.",
+        "files": [
+          [
+            "yuxiglobal_home.png",
+            "Página principal final",
+            "Final homepage"
+          ]
+        ]
+      }
+    ],
+    "archive": []
+  },
+  "comcast": {
+    "stages": [
+      {
+        "es": "Comprender personas y sistemas",
+        "en": "Understand people and systems",
+        "textEs": "Los perfiles y el ecosistema ATLAS sitúan a empleados, administradores y soporte dentro de las dependencias operativas.",
+        "textEn": "Profiles and the ATLAS ecosystem place employees, administrators and support within operational dependencies.",
+        "files": [
+          [
+            "Personas_Comcast.png",
+            "Perfiles de usuario",
+            "User profiles"
+          ],
+          [
+            "Comcast_Problem.jpg",
+            "Ecosistema ATLAS",
+            "ATLAS ecosystem"
+          ]
+        ]
+      },
+      {
+        "es": "Conectar el servicio completo",
+        "en": "Connect the complete service",
+        "textEs": "El mapa de experiencia hace visibles las relaciones entre autenticación, clientes, roles y procesos de soporte.",
+        "textEn": "The experience map makes relationships between authentication, clients, roles and support processes visible.",
+        "files": [
+          [
+            "User_Journey_maps.jpg",
+            "Mapa de experiencia y servicio",
+            "Experience and service map"
+          ]
+        ]
+      },
+      {
+        "es": "Revisar las interacciones",
+        "en": "Review the interactions",
+        "textEs": "Wireframes y evaluación del recorrido permiten seguir la tarea desde el acceso hasta el catálogo y la identificación del equipo.",
+        "textEn": "Wireframes and flow evaluation trace the task from login to catalog and equipment identification.",
+        "files": [
+          [
+            "Wireframe_Comcast.jpg",
+            "Wireframes anotados",
+            "Annotated wireframes"
+          ],
+          [
+            "flow_evaluation.jpg",
+            "Evaluación del flujo móvil",
+            "Mobile flow evaluation"
+          ]
+        ]
+      },
+      {
+        "es": "Acercar el autoservicio",
+        "en": "Bring self-service closer",
+        "textEs": "Las pantallas finales reúnen catálogo, detalle e identificación del equipo en una experiencia móvil común.",
+        "textEn": "Final screens bring catalog, detail and equipment identification into a shared mobile experience.",
+        "files": [
+          [
+            "app_solution.jpg",
+            "Solución móvil",
+            "Mobile solution"
+          ]
+        ]
+      }
+    ],
+    "archive": [
+      "Comcast.jpg"
+    ]
+  },
+  "apex": {
+    "stages": [
+      {
+        "es": "Entender las dependencias",
+        "en": "Understand dependencies",
+        "textEs": "La arquitectura de aplicación sitúa servicios, autenticación e interfaz. Es el marco técnico de la modernización.",
+        "textEn": "The application architecture places services, authentication and interface in context: the technical framework for modernization.",
+        "files": [
+          [
+            "App_Arquitecture.jpg",
+            "Arquitectura de aplicación",
+            "Application architecture"
+          ]
+        ]
+      },
+      {
+        "es": "Estructurar las tareas",
+        "en": "Structure the tasks",
+        "textEs": "El flujo de cuentas organiza las acciones de crear, consultar y actualizar antes de definir las pantallas.",
+        "textEn": "The account flow organizes create, view and update actions before defining the screens.",
+        "files": [
+          [
+            "User_Flow_Apex.jpg",
+            "Flujo de gestión de cuentas",
+            "Account-management flow"
+          ]
+        ]
+      },
+      {
+        "es": "Precisar la interacción",
+        "en": "Specify the interaction",
+        "textEs": "Wireframes y anotaciones documentan configuración, relaciones entre controles y requisitos de implementación.",
+        "textEn": "Wireframes and annotations document configuration, control relationships and implementation requirements.",
+        "files": [
+          [
+            "Wireframe_Apex.jpg",
+            "Wireframes de configuración",
+            "Configuration wireframes"
+          ],
+          [
+            "Specs_Apex.jpg",
+            "Especificaciones de interfaz",
+            "Interface specifications"
+          ]
+        ]
+      },
+      {
+        "es": "Adaptar la operación",
+        "en": "Adapt operations",
+        "textEs": "La composición final muestra la administración de cuentas en escritorio y tablet, conservando la continuidad de la tarea.",
+        "textEn": "The final composition shows account administration on desktop and tablet, preserving task continuity.",
+        "files": [
+          [
+            "resoult_Apex.jpg",
+            "Interfaz responsive final",
+            "Final responsive interface"
+          ]
+        ]
+      }
+    ],
+    "archive": [
+      "Apex.jpg"
+    ]
+  },
+  "advarra": {
+    "stages": [
+      {
+        "es": "Entender la estructura actual.",
+        "en": "Understand the current structure.",
+        "textEs": "El mapa As-Is de eSource/EDC hace visibles los módulos y sus relaciones: administración, formularios, protocolos, reportes y búsqueda. Este artefacto corresponde a eSource/EDC, no a una pantalla de OnCore.",
+        "textEn": "The eSource/EDC As-Is map makes modules and relationships visible: administration, forms, protocols, reports and search. This artifact belongs to eSource/EDC, not an OnCore screen.",
+        "files": [
+          [
+            "advarra-architecture.png",
+            "eSource/EDC · Arquitectura As-Is",
+            "eSource/EDC · As-Is architecture"
+          ]
+        ]
+      },
+      {
+        "es": "Convertir hallazgos en dirección.",
+        "en": "Turn findings into direction.",
+        "textEs": "La recomendación compara el enfoque actual con problemas de descubrimiento y accesibilidad. Propone categorías visibles, navegación jerárquica estable, subnavegación contextual y administración según permisos.",
+        "textEn": "The recommendation compares the current approach with discoverability and accessibility concerns. It proposes visible categories, stable hierarchical navigation, contextual subnavigation and permission-aware administration.",
+        "files": [
+          [
+            "advarra-recommendation.png",
+            "eSource/EDC · Recomendaciones de navegación",
+            "eSource/EDC · Navigation recommendations"
+          ]
+        ]
+      },
+      {
+        "es": "Dar significado al sistema.",
+        "en": "Give the system meaning.",
+        "textEs": "La arquitectura ADS separa valores visuales de significado de producto. Define niveles de tokens, convenciones de nombres y reglas de gobierno para conectar Figma y código. El mapeo de Mantine forma parte de mi trabajo con ingeniería.",
+        "textEn": "ADS architecture separates visual values from product meaning. It defines token layers, naming conventions and governance rules connecting Figma and code. Mantine mapping is part of my work with engineering.",
+        "files": [
+          [
+            "advarra-tokens.png",
+            "ADS · Arquitectura y gobierno de tokens",
+            "ADS · Token architecture and governance"
+          ]
+        ]
+      },
+      {
+        "es": "Documentar el comportamiento.",
+        "en": "Document behavior.",
+        "textEs": "Las librerías muestran jerarquías de acción, foco, estados deshabilitados, tamaños y temas claro/oscuro. La tabla incorpora estados con contenido, vacío, carga y error, con datos ilustrativos. Estas especificaciones alimentan la revisión humana de componentes y la exploración de auditorías asistidas por IA.",
+        "textEn": "The libraries show action hierarchy, focus, disabled states, sizes and light/dark themes. The table includes populated, empty, loading and error states with illustrative data. These specifications support human component review and exploration of AI-assisted audits.",
+        "files": [
+          [
+            "advarra-buttons.png",
+            "ADS · Botones, estados y temas",
+            "ADS · Buttons, states and themes"
+          ],
+          [
+            "advarra-table.png",
+            "ADS · Tablas y estados · datos ilustrativos",
+            "ADS · Tables and states · illustrative data"
+          ]
+        ]
+      }
+    ],
+    "archive": []
+  }
+}
