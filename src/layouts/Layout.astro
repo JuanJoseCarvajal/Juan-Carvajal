@@ -1,6 +1,6 @@
 ---
 import { copy, type Locale } from '../data/i18n';
-const {lang='es',title,description,alternate,dedicated=false}=Astro.props as {lang:Locale;title?:string;description?:string;alternate:string;dedicated?:boolean};
+const {lang='es',title,description,alternate,dedicated=false,designSystem=false}=Astro.props as {lang:Locale;title?:string;description?:string;alternate:string;dedicated?:boolean;designSystem?:boolean};
 const es=lang==='es'; const t=copy[lang]; const home=es?'/':'/en/';
 const links=[['about',es?'Sobre mí':'About'],['experience',es?'Experiencia':'Experience'],['education',es?'Formación':'Education'],['work',es?'Proyectos':'Work'],['services',es?'Servicios':'Services'],['contact',es?'Contacto':'Contact']];
 ---
@@ -13,6 +13,7 @@ const links=[['about',es?'Sobre mí':'About'],['experience',es?'Experiencia':'Ex
   <meta property="og:locale" content={es?'es_CO':'en_US'}/><title>{title||t.title}</title>
   <link rel="icon" href="/brand/symbol.svg" type="image/svg+xml"/>
   <link rel="alternate" hreflang={es?'en':'es'} href={alternate}/><link rel="stylesheet" href="/theme.css"/>
+  {designSystem&&<><link rel="stylesheet" href="/tokens.css"/><link rel="stylesheet" href="/experience.css"/></>}
   <script is:inline src="/theme.js"></script>
 </head>
 <body class:list={{'dedicated-case':dedicated}}>
