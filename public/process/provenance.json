@@ -1,0 +1,560 @@
+{
+  "method": "Layout-only SVG compositions embedding unchanged original image bytes.",
+  "originalCount": 64,
+  "sourceChecksums": {
+    "AI.png": "06e0b83048f0e5b50bd1a6475f598a002ed920d8443d7169de4d7622120b1929",
+    "Accesibility-01.png": "b5d9f2097d58a8a2ed6bd501e130496c19a3c6f3684eefb531332438067bacff",
+    "Accesibility-02.png": "d7fe93bde6d9f072da111e7ed0d777b55d0249833d3d11baf67f9ce13e1a8fe3",
+    "Accesibility-03.png": "6fadd13d8c5e26a89de36a8d5db68894e806171d1e7f0fd4fc4b6e19d75cb02f",
+    "Accesibility-04.png": "2df3bccb040c5ca31d513c901bd30d1e7f8551c1eb8532e1ccf15b7ad5c55fb0",
+    "Accesibility-05.png": "a1ef7a69971049c2b9bdb1dc4c021e756eb6d31a7710f10e3c10f2d6735e15d8",
+    "Accesibility-06.png": "69e87d2f073aa83552ea51038bae3cbd9435fca00c0ca65eeaa3148c684b4be1",
+    "Apex.jpg": "390d246ede4d0804e66edd9cabe37ee9e7f8f4d6fd1866a66a1e3509765e7425",
+    "App_Arquitecture.jpg": "ce62818c2d6d0f64c582335582acab77c80bdeeff23d04fd7061b04f4aa7b0d5",
+    "BrainShark.png": "9892400e084142cc53441059f5d200f2ce236970ae76524383a21e42f496076f",
+    "BuildingLink.png": "4feac28e0c1409471cd49347c37196dcc47ec5c197d366bd9b646df7b0125e40",
+    "Comcast.jpg": "b010a696ae963b8718c96e78725d2d6898b1b9fd272caeb8c94655125a98b72a",
+    "Comcast_Problem.jpg": "286403e3334dc823f096cb8eb9751b91d3ddb19bb7b93e8dd5238625a032be16",
+    "Disney-01.png": "5bb2f5254c069119469abd450b4365a209e06b830ad62ed1f18239d4b34943c6",
+    "Disney-02.png": "c0213d37f2555b77bedf58b37e68afcb88d7f89bfbb9683a45ac99be39688a56",
+    "Disney-03.png": "7d5fb7f4079d99b9ead4d2bd55b2a833a31df8a9bc02e093deacdc4688626404",
+    "Disney_DS_01.png": "b948600b06c20965f899de04043006089b12c647e6e8e3d02423c9aa9bc14add",
+    "Disney_DS_02.png": "d63ec444b49b2025865b3b7f116fd3281fd174f46655cd6efaa1eafb05f28ee9",
+    "Disney_DS_03.png": "f446c789892139249c4e891bf69f070d0ee35c3951e514d17c19fd441c8b7838",
+    "Disney_DS_04.png": "0d42b6601c3ec96809b29e1f44bf95469a03a819e73b3f32932e42dd4d71d2eb",
+    "Disney_DS_05.png": "215539f09efd7b63dead2bf9915067879934d7fbd285369d4c7f222a3013b542",
+    "Disney_Flows_01.png": "3ee89eb1d0c957a9fd1b03a9dd9dab8a1d004a1bf1d48805dd11e3897e03ecdc",
+    "Disney_Flows_02.png": "69e9b4754f66e8fa74147e7c3e5b02555d2654b3d8d21d328cf2b38b0f407e8f",
+    "Disney_Flows_03.png": "59a90d54b804e507f8839e452d36a0651f1b7a637a8272e720b3499fd6c3bd3e",
+    "Disney_Handoff_01.png": "5a0344ddea586600fd5c68bd5036aeb4d836b5fdcffdffa2cf8b52a557c57925",
+    "Disney_Handoff_02.png": "47ec3a4b6706a35a69f6f4ef10274ce88e509936c5bde1648355400db506bc65",
+    "Disney_Handoff_03.png": "bbb4861a9d11a6a0978b64d498884d92c9025b0a069dc71a365b346b520c6879",
+    "Goal.png": "c83b26d6386460a9954c22612d6a716f1f47a9280d36b1bcf255b9575e7138cd",
+    "IA_Yuxi.png": "226099876f7089855c151df8deb44a3abf259acabf33a2c5e516299e7773bf9c",
+    "Info_Archi-01.png": "7b607bb8231ac34b028ecde9f86e851fa31e9c767e4d8c488ebd09c3f38ba8d5",
+    "Info_Archi-02.png": "06d6c27e881f550e74fea39c6e52ce0fd9834f30759695cef5e8be3bb7ed6269",
+    "Info_Archi-03.png": "8ed7077a1fffa39994a1434fbbc6af22e5eccd94474500d3e8863f28a8e2e76e",
+    "Info_Archi-04.png": "2f7e3e269f4e0e5855cc8eed1d8be2b9719746aa683b01ab9127a75c9ef5e7b4",
+    "MacBook.png": "c942e79935caa84ae14c9253cf89d01f7c13429b896163f43f4c39dc8e2fe5ac",
+    "Personas.png": "e7356fab5282f475158f57ff78d03ae4a0ecc7d9bc407e1e0a60d077747817b4",
+    "Personas_Comcast.png": "bd08e5b97d2c19b414a58657d238c9e4dffb0ebf8373e2e60cb1389f99769f75",
+    "Process.png": "08a0bb67040daf11a3c4cac8a191ebc65c2cb47604f96d3690002a00ff92b7e4",
+    "Specs_Apex.jpg": "93858f38302370022b7bad77e228ad9a94df3381a5f0b9d626fd793a799442ec",
+    "UI_Audit-01.png": "74cd6f173eeb925ac322a990ed18e17b757be31b16fbca17b0042d321a883e01",
+    "UI_Audit-02.png": "8d79638de2015eeca9246c2585f32cb0a5bb94af122ff936c6175f21d7f97732",
+    "UI_Audit-03.png": "7a3264a9a805ad70b41e64113f0bf3a7cabc88a7512adc19d4f356d475de7209",
+    "UI_Audit-04.png": "404ead1c88ac3e3f130ade842645479fed0d5c397569f7bf32b7ce741e4e88bd",
+    "UI_Audit-05.png": "01f37a3deedc860303ef91dd8d909a2a14f7b3f94b8e338b4b612ab3a1f3e508",
+    "UI_Audit-06.png": "1e947c6f61ad570661d94df9cfad225215cb5bf2ac54c4c5da49782a2d956269",
+    "User_Flow_Apex.jpg": "f44bfe144da260b9219402975afc82a3b6e21bb901efe15ee76e54dbfee169cd",
+    "User_Flows-01.png": "9f47aadfed83a59f91e9f4a439c511cf5f6a7f4e807e656c19ee93c15f92bff3",
+    "User_Flows-02.png": "36b0a1c0171807e50662ffdc0f2cc5c058ebd860c88cdaca47d1fc7dc458e2a3",
+    "User_Flows-03.png": "e69f40adc4fa0937db1b5f9354bd085bf3fc8e45be56c7e2e953b8a63d6d9754",
+    "User_Flows-04.png": "eac8943a3dd20f2c84003ddf97bbc50cfc156e48815f4797d204600346d2a603",
+    "User_Flows-05.png": "afe9d5ee16dd53440d7197010583bce493169f92d766befaf7e802853c951e69",
+    "User_Flows-06.png": "e6f7904fde28eb83ad65b61604a40e0c4f1fc5e38c69b9c36a8d37aba97f9d06",
+    "User_Journey_maps.jpg": "394507b5f243b6f517d709e234e2d0f3ebd1ba20a9fbc54b059bffb23df693ab",
+    "Wireframe_Apex.jpg": "b0e45f8d42b10d28abdfe17ec7a967a1276919628ad9e02e9c82ddec972521cd",
+    "Wireframe_Comcast.jpg": "e7a6faed174ebb8a123c8d66f6e9d1ce5ccda04fc939fb1258d444f7a67bc10a",
+    "Yuxi_pasific_Web.png": "33469cd189eb90ca544059762df8cfe926195b9d695affe851433a4f97feb309",
+    "app.png": "d8f0bac74e2fe8b4d62cca08afe775a91dd24db855fadb6236e31addbc1e5075",
+    "app_solution.jpg": "7f07b6506e3d1f7fff05b58dd8ad37e284d920ada1ee07fe14c35b0eb94d1bb9",
+    "flow_evaluation.jpg": "24b93faff81a9a7afcc1aa04770bdd87b6855b9a9587bc00500ed2c1ce4b118d",
+    "hd-mocks.png": "05a276679a10ba699148356492d8a9ef92ffde38ddf150704e2a4d6c309fb0ea",
+    "intro.jpg": "f36a7e36ddf0eda95176a38a6aecef3801ffe1e539f9ac0e195a158efd79f3a1",
+    "logos_yuxi.png": "06c285461901d82f15d9adab60a04c8c8c05d4ceddf750a0f615b42ab5c34e48",
+    "problema.png": "42b1b31a0bd4fd46909207abf4f73ff2181aecea3654a06f37dd213ad7f4d252",
+    "resoult_Apex.jpg": "82c7d4a0addbab4ba650f578c649897d144739069361b722677b395fcddc8749",
+    "yuxiglobal_home.png": "c6a1b454603342d92efa7f1202dc3c1ada37c8ccb129117aec6cac4cc62a825b"
+  },
+  "stages": {
+    "carnival": {
+      "stages": [
+        {
+          "es": "Comprender el recorrido",
+          "en": "Understand the journey",
+          "textEs": "El material de investigación conecta actividades y puntos de contacto. Es la base para mirar el pedido como un recorrido completo.",
+          "textEn": "Research material connects activities and touchpoints: a foundation for considering an order as a complete journey.",
+          "files": [
+            [
+              "Process.png",
+              "Investigación y mapas del proceso",
+              "Research and process maps"
+            ]
+          ]
+        },
+        {
+          "es": "Alinear los puntos de contacto",
+          "en": "Align the touchpoints",
+          "textEs": "La composición desktop y móvil muestra cómo la dirección visual acompaña las necesidades de reserva y compra.",
+          "textEn": "The desktop and mobile composition shows how the visual direction supports booking and purchase needs.",
+          "files": [
+            [
+              "Goal.png",
+              "Dirección de experiencia y componentes",
+              "Experience direction and components"
+            ]
+          ]
+        },
+        {
+          "es": "Construir un lenguaje común",
+          "en": "Build a shared language",
+          "textEs": "El sistema HUB documenta tipografía, iconografía y color. Este artefacto muestra la base visual del ecosistema.",
+          "textEn": "The HUB system documents typography, iconography and color. This artifact shows the ecosystem’s visual foundation.",
+          "files": [
+            [
+              "intro.jpg",
+              "Fundamentos del sistema HUB",
+              "HUB system foundations"
+            ]
+          ]
+        },
+        {
+          "es": "Conectar interfaz y especificación",
+          "en": "Connect interface and specification",
+          "textEs": "La búsqueda de pedidos, carga masiva y referencias de tokens hacen explícita la relación entre componentes y comportamiento.",
+          "textEn": "Order search, bulk upload and token references make the relationship between components and behavior explicit.",
+          "files": [
+            [
+              "MacBook.png",
+              "Gestión de pedidos y tokens",
+              "Order management and tokens"
+            ]
+          ]
+        }
+      ],
+      "archive": []
+    },
+    "disney": {
+      "stages": [
+        {
+          "es": "Entender roles y preguntas",
+          "en": "Understand roles and questions",
+          "textEs": "El mapa del ecosistema y la guía de entrevistas ayudan a alinear perspectivas antes de definir las interfaces.",
+          "textEn": "The ecosystem map and interview guide help align perspectives before defining interfaces.",
+          "files": [
+            [
+              "Disney-01.png",
+              "Mapa del ecosistema",
+              "Ecosystem map"
+            ],
+            [
+              "Disney-02.png",
+              "Guía de entrevistas",
+              "Interview guide"
+            ]
+          ]
+        },
+        {
+          "es": "Dar estructura al trabajo",
+          "en": "Structure the work",
+          "textEs": "Los flujos de xStreams y sus wireframes conectan acciones, navegación y pantallas antes del refinamiento visual.",
+          "textEn": "xStreams flows and wireframes connect actions, navigation and screens before visual refinement.",
+          "files": [
+            [
+              "Disney_Flows_01.png",
+              "Flujo de xStreams",
+              "xStreams flow"
+            ],
+            [
+              "Disney_Flows_02.png",
+              "Wireframes anotados",
+              "Annotated wireframes"
+            ]
+          ]
+        },
+        {
+          "es": "Definir las reglas compartidas",
+          "en": "Define shared rules",
+          "textEs": "Color y tipografía se documentan como decisiones reutilizables en distintas aplicaciones y temas.",
+          "textEn": "Color and typography are documented as reusable decisions across applications and themes.",
+          "files": [
+            [
+              "Disney_DS_01.png",
+              "Paleta y tokens de color",
+              "Palette and color tokens"
+            ],
+            [
+              "Disney_DS_02.png",
+              "Tipografía desktop · tema oscuro",
+              "Desktop typography · dark theme"
+            ]
+          ]
+        },
+        {
+          "es": "Hacer el diseño implementable",
+          "en": "Make the design implementable",
+          "textEs": "Las retículas responsive y el flujo de creación de procesadores documentan adaptación, estados y continuidad de la tarea.",
+          "textEn": "Responsive grids and the processor-creation flow document adaptation, states and task continuity.",
+          "files": [
+            [
+              "Disney_Handoff_01.png",
+              "Retículas responsive",
+              "Responsive grids"
+            ],
+            [
+              "Disney_Handoff_03.png",
+              "Flujo y especificaciones de entrega",
+              "Flow and handoff specifications"
+            ]
+          ]
+        }
+      ],
+      "archive": [
+        "Disney-03.png",
+        "Disney_DS_03.png",
+        "Disney_DS_04.png",
+        "Disney_DS_05.png",
+        "Disney_Flows_03.png",
+        "Disney_Handoff_02.png"
+      ]
+    },
+    "buildinglink": {
+      "stages": [
+        {
+          "es": "Mapear la plataforma actual",
+          "en": "Map the current platform",
+          "textEs": "La arquitectura distingue las tareas del personal y de los residentes. Hace visibles las dependencias de la plataforma antes de su evolución.",
+          "textEn": "The architecture distinguishes staff and resident tasks, making platform dependencies visible before its evolution.",
+          "files": [
+            [
+              "Info_Archi-02.png",
+              "Arquitectura · personal",
+              "Architecture · staff"
+            ],
+            [
+              "Info_Archi-04.png",
+              "Arquitectura · residentes",
+              "Architecture · residents"
+            ]
+          ]
+        },
+        {
+          "es": "Hacer visibles los recorridos",
+          "en": "Make journeys visible",
+          "textEs": "El registro de mascotas y la biblioteca de documentos muestran cómo se descomponen funcionalidades existentes en tareas y decisiones.",
+          "textEn": "Pet registration and the document library show how existing functionality is broken down into tasks and decisions.",
+          "files": [
+            [
+              "User_Flows-02.png",
+              "Registro de mascotas",
+              "Pet registration"
+            ],
+            [
+              "User_Flows-05.png",
+              "Biblioteca · añadir documento",
+              "Library · add document"
+            ]
+          ]
+        },
+        {
+          "es": "Priorizar las fricciones",
+          "en": "Prioritize friction",
+          "textEs": "Las anotaciones del login y del dashboard sitúan los hallazgos en su contexto. La severidad orienta la conversación sobre qué resolver primero.",
+          "textEn": "Login and dashboard annotations place findings in context. Severity supports the conversation about what to address first.",
+          "files": [
+            [
+              "UI_Audit-04.png",
+              "Auditoría del acceso",
+              "Login audit"
+            ],
+            [
+              "UI_Audit-05.png",
+              "Auditoría del dashboard",
+              "Dashboard audit"
+            ]
+          ]
+        },
+        {
+          "es": "Documentar accesibilidad",
+          "en": "Document accessibility",
+          "textEs": "Los ejemplos de texto alternativo y subtítulos relacionan criterios de accesibilidad con contenido e implementación.",
+          "textEn": "Alternative-text and caption examples connect accessibility criteria with content and implementation.",
+          "files": [
+            [
+              "Accesibility-04.png",
+              "Revisión de texto alternativo",
+              "Alternative-text review"
+            ],
+            [
+              "Accesibility-05.png",
+              "Revisión de subtítulos",
+              "Caption review"
+            ]
+          ]
+        }
+      ],
+      "archive": [
+        "BuildingLink.png",
+        "Info_Archi-01.png",
+        "Info_Archi-03.png",
+        "User_Flows-01.png",
+        "User_Flows-03.png",
+        "User_Flows-04.png",
+        "User_Flows-06.png",
+        "UI_Audit-01.png",
+        "UI_Audit-02.png",
+        "UI_Audit-03.png",
+        "UI_Audit-06.png",
+        "Accesibility-01.png",
+        "Accesibility-02.png",
+        "Accesibility-03.png",
+        "Accesibility-06.png"
+      ]
+    },
+    "brainshark": {
+      "stages": [
+        {
+          "es": "Reconocer la fragmentación",
+          "en": "Recognize fragmentation",
+          "textEs": "La interfaz previa permite situar el problema de navegación y consistencia descrito en el caso.",
+          "textEn": "The earlier interface places the case’s navigation and consistency problem in context.",
+          "files": [
+            [
+              "problema.png",
+              "Interfaz de partida",
+              "Starting interface"
+            ]
+          ]
+        },
+        {
+          "es": "Entender a quienes aprenden",
+          "en": "Understand the learners",
+          "textEs": "Los perfiles organizan necesidades y tareas de los usuarios, conectando investigación y decisiones de producto.",
+          "textEn": "Profiles organize user needs and tasks, connecting research with product decisions.",
+          "files": [
+            [
+              "Personas.png",
+              "Perfiles y necesidades",
+              "Profiles and needs"
+            ]
+          ]
+        },
+        {
+          "es": "Organizar el acceso al contenido",
+          "en": "Organize content access",
+          "textEs": "La arquitectura representa las relaciones entre áreas y contenidos que sostienen la experiencia de aprendizaje.",
+          "textEn": "The architecture represents the relationships between areas and content supporting the learning experience.",
+          "files": [
+            [
+              "AI.png",
+              "Arquitectura de información",
+              "Information architecture"
+            ]
+          ]
+        },
+        {
+          "es": "Conectar web y móvil",
+          "en": "Connect web and mobile",
+          "textEs": "La biblioteca web y las pantallas móviles muestran la dirección final de navegación y acceso a materiales.",
+          "textEn": "The web library and mobile screens show the final direction for navigation and access to materials.",
+          "files": [
+            [
+              "hd-mocks.png",
+              "Biblioteca web",
+              "Web library"
+            ],
+            [
+              "app.png",
+              "Experiencia móvil",
+              "Mobile experience"
+            ]
+          ]
+        }
+      ],
+      "archive": [
+        "BrainShark.png"
+      ]
+    },
+    "yuxi-global": {
+      "stages": [
+        {
+          "es": "Leer el punto de partida",
+          "en": "Read the starting point",
+          "textEs": "La presencia anterior permite observar la distancia entre la oferta de servicios y su expresión digital.",
+          "textEn": "The previous presence provides context for the gap between the service offering and its digital expression.",
+          "files": [
+            [
+              "Yuxi_pasific_Web.png",
+              "Presencia digital anterior",
+              "Previous digital presence"
+            ]
+          ]
+        },
+        {
+          "es": "Alinear la identidad",
+          "en": "Align the identity",
+          "textEs": "La evolución de Yuxi Pacific a Yuxi Global enmarca la nueva dirección de marca.",
+          "textEn": "The evolution from Yuxi Pacific to Yuxi Global frames the new brand direction.",
+          "files": [
+            [
+              "logos_yuxi.png",
+              "Evolución de la identidad",
+              "Identity evolution"
+            ]
+          ]
+        },
+        {
+          "es": "Ordenar la propuesta",
+          "en": "Organize the proposition",
+          "textEs": "La navegación da un lugar claro a servicios, carreras y contenidos, conectando negocio y talento.",
+          "textEn": "Navigation gives services, careers and content a clear place, connecting business and talent.",
+          "files": [
+            [
+              "IA_Yuxi.png",
+              "Navegación propuesta",
+              "Proposed navigation"
+            ]
+          ]
+        },
+        {
+          "es": "Expresar el nuevo ecosistema",
+          "en": "Express the new ecosystem",
+          "textEs": "La página final reúne la propuesta de servicios y la narrativa de marca en una experiencia continua.",
+          "textEn": "The final page brings the service proposition and brand narrative into one continuous experience.",
+          "files": [
+            [
+              "yuxiglobal_home.png",
+              "Página principal final",
+              "Final homepage"
+            ]
+          ]
+        }
+      ],
+      "archive": []
+    },
+    "comcast": {
+      "stages": [
+        {
+          "es": "Comprender personas y sistemas",
+          "en": "Understand people and systems",
+          "textEs": "Los perfiles y el ecosistema ATLAS sitúan a empleados, administradores y soporte dentro de las dependencias operativas.",
+          "textEn": "Profiles and the ATLAS ecosystem place employees, administrators and support within operational dependencies.",
+          "files": [
+            [
+              "Personas_Comcast.png",
+              "Perfiles de usuario",
+              "User profiles"
+            ],
+            [
+              "Comcast_Problem.jpg",
+              "Ecosistema ATLAS",
+              "ATLAS ecosystem"
+            ]
+          ]
+        },
+        {
+          "es": "Conectar el servicio completo",
+          "en": "Connect the complete service",
+          "textEs": "El mapa de experiencia hace visibles las relaciones entre autenticación, clientes, roles y procesos de soporte.",
+          "textEn": "The experience map makes relationships between authentication, clients, roles and support processes visible.",
+          "files": [
+            [
+              "User_Journey_maps.jpg",
+              "Mapa de experiencia y servicio",
+              "Experience and service map"
+            ]
+          ]
+        },
+        {
+          "es": "Revisar las interacciones",
+          "en": "Review the interactions",
+          "textEs": "Wireframes y evaluación del recorrido permiten seguir la tarea desde el acceso hasta el catálogo y la identificación del equipo.",
+          "textEn": "Wireframes and flow evaluation trace the task from login to catalog and equipment identification.",
+          "files": [
+            [
+              "Wireframe_Comcast.jpg",
+              "Wireframes anotados",
+              "Annotated wireframes"
+            ],
+            [
+              "flow_evaluation.jpg",
+              "Evaluación del flujo móvil",
+              "Mobile flow evaluation"
+            ]
+          ]
+        },
+        {
+          "es": "Acercar el autoservicio",
+          "en": "Bring self-service closer",
+          "textEs": "Las pantallas finales reúnen catálogo, detalle e identificación del equipo en una experiencia móvil común.",
+          "textEn": "Final screens bring catalog, detail and equipment identification into a shared mobile experience.",
+          "files": [
+            [
+              "app_solution.jpg",
+              "Solución móvil",
+              "Mobile solution"
+            ]
+          ]
+        }
+      ],
+      "archive": [
+        "Comcast.jpg"
+      ]
+    },
+    "apex": {
+      "stages": [
+        {
+          "es": "Entender las dependencias",
+          "en": "Understand dependencies",
+          "textEs": "La arquitectura de aplicación sitúa servicios, autenticación e interfaz. Es el marco técnico de la modernización.",
+          "textEn": "The application architecture places services, authentication and interface in context: the technical framework for modernization.",
+          "files": [
+            [
+              "App_Arquitecture.jpg",
+              "Arquitectura de aplicación",
+              "Application architecture"
+            ]
+          ]
+        },
+        {
+          "es": "Estructurar las tareas",
+          "en": "Structure the tasks",
+          "textEs": "El flujo de cuentas organiza las acciones de crear, consultar y actualizar antes de definir las pantallas.",
+          "textEn": "The account flow organizes create, view and update actions before defining the screens.",
+          "files": [
+            [
+              "User_Flow_Apex.jpg",
+              "Flujo de gestión de cuentas",
+              "Account-management flow"
+            ]
+          ]
+        },
+        {
+          "es": "Precisar la interacción",
+          "en": "Specify the interaction",
+          "textEs": "Wireframes y anotaciones documentan configuración, relaciones entre controles y requisitos de implementación.",
+          "textEn": "Wireframes and annotations document configuration, control relationships and implementation requirements.",
+          "files": [
+            [
+              "Wireframe_Apex.jpg",
+              "Wireframes de configuración",
+              "Configuration wireframes"
+            ],
+            [
+              "Specs_Apex.jpg",
+              "Especificaciones de interfaz",
+              "Interface specifications"
+            ]
+          ]
+        },
+        {
+          "es": "Adaptar la operación",
+          "en": "Adapt operations",
+          "textEs": "La composición final muestra la administración de cuentas en escritorio y tablet, conservando la continuidad de la tarea.",
+          "textEn": "The final composition shows account administration on desktop and tablet, preserving task continuity.",
+          "files": [
+            [
+              "resoult_Apex.jpg",
+              "Interfaz responsive final",
+              "Final responsive interface"
+            ]
+          ]
+        }
+      ],
+      "archive": [
+        "Apex.jpg"
+      ]
+    }
+  }
+}

@@ -5,7 +5,7 @@ if (stage) {
  const controller = stage.querySelector<HTMLElement>('.object-controller')!;
  const object = stage.querySelector<HTMLElement>('.design-object')!;
  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
- const desktop = matchMedia('(min-width: 1000px)');
+ const desktop = matchMedia('(min-width: 1000px) and (min-height: 760px)');
  let active = 0, yaw = 0, pitch = 0, drag: {id:number;x:number;y:number}|null = null;
  const pose = () => {
   object.style.setProperty('--object-y', `${[-16,12,-24,0,16][active]+yaw}deg`);
@@ -21,7 +21,7 @@ if (stage) {
  const scrollable = () => desktop.matches && !reduced.matches;
  const onScroll = () => {
   if (!scrollable()) return;
-  const travel=stage.offsetHeight-innerHeight+110;
+  const travel=Math.max(1,stage.offsetHeight-innerHeight+110);
   const progress=Math.max(0,Math.min(1,(110-stage.getBoundingClientRect().top)/travel));
   const index=Math.min(4,Math.floor(progress*5));
   if(index!==active)select(index);

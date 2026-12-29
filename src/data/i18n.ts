@@ -1,8 +1,8 @@
 export type Locale = 'es' | 'en';
 export const copy = {
   es: {
-    title: 'Juan Carvajal — Arquitectura de experiencias y diseño de producto',
-    description: 'Transformo productos complejos en experiencias claras. Estrategia UX, diseño de producto y sistemas de diseño con Juan Carvajal.',
+    title: 'Juan Carvajal — UX/UI, frontend y orquestación de IA',
+    description: 'Estrategia de producto, UX/UI y frontend conectados mediante orquestación de IA, sistemas de diseño y validación humana.',
     nav: ['Proyectos', 'Servicios', 'Sobre mí'], contact: 'Hablemos', skip: 'Ir al contenido', theme: 'Cambiar tema', menu: 'Abrir menú',
     eyebrow: 'JUAN CARVAJAL / EXPERIENCE ARCHITECT', hero1: 'Menos fricción.', hero2: 'Más sentido.',
     intro: 'Diseño experiencias que conectan lo que las personas necesitan con lo que tu negocio quiere lograr.',
@@ -22,14 +22,14 @@ export const copy = {
     aboutText2:'La psicología, el psicoanálisis y los factores humanos influyen en mi manera de trabajar. Observo la pausa antes de un clic, la duda en un flujo y el momento en que todo empieza a tener sentido.',
     aboutText3:'Conecto investigación, arquitectura de información y desarrollo frontend para convertir esa comprensión en productos que respeten el tiempo y la atención de las personas.',
     experience:'Experiencia', education:'Formación', details:'Ver responsabilidades',
-    contactLabel:'05 / CONSTRUYAMOS ALGO CON SENTIDO', contactTitle:'¿Qué podemos\nhacer más simple?', contactIntro:'Cuéntame en qué estás trabajando, qué necesita cambiar y a dónde quieres llegar.',
+    contactLabel:'05 / CONSTRUYAMOS ALGO CON SENTIDO', contactTitle:'¿Qué podemos\nhacer más simple?', contactIntro:'Cuéntame qué producto quieres mejorar y dónde necesitas conectar UX/UI, frontend e IA.',
     name:'Tu nombre', email:'Tu correo', service:'¿En qué puedo ayudarte?', message:'Cuéntame sobre tu proyecto', optional:'Selecciona un servicio', submit:'Continuar por correo',
     formNote:'Se abrirá tu aplicación de correo con la consulta preparada. Envíala allí para contactarme.', footer:'Diseño con intención. Experiencias con sentido.', back:'Volver a proyectos', challenge:'El reto', solution:'La solución', impact:'El impacto', overview:'CONTEXTO DEL PROYECTO', next:'Siguiente proyecto', related:'¿Tu producto enfrenta un reto parecido?', relatedCta:'Hablemos de tu proyecto', resultNote:'Resultado documentado en el portafolio original.',
     briefTitle:'Tu consulta está lista', copy:'Copiar consulta', copied:'Consulta copiada', download:'Descargar consulta', briefHelp:'Si tu aplicación de correo no se abrió, copia la consulta y envíala a hello@juancarvajal.site.',
   },
   en: {
-    title: 'Juan Carvajal — Experience architecture & product design',
-    description: 'Turning complex products into clear experiences. UX strategy, product design and design systems with Juan Carvajal.',
+    title: 'Juan Carvajal — UX/UI, frontend & AI orchestration',
+    description: 'Product strategy, UX/UI and frontend connected through AI orchestration, design systems and human validation.',
     nav: ['Work', 'Services', 'About'], contact: 'Let’s talk', skip: 'Skip to content', theme: 'Switch theme', menu: 'Open menu',
     eyebrow: 'JUAN CARVAJAL / EXPERIENCE ARCHITECT', hero1: 'Less friction.', hero2: 'More meaning.',
     intro: 'I design experiences that connect what people need with what your business wants to achieve.',
@@ -49,9 +49,18 @@ export const copy = {
     aboutText2:'Psychology, psychoanalysis and human factors shape the way I work. I notice the pause before a click, the hesitation in a flow and the moment when things begin to make sense.',
     aboutText3:'I connect research, information architecture and frontend development to turn that understanding into products that respect people’s time and attention.',
     experience:'Experience', education:'Education', details:'View responsibilities',
-    contactLabel:'05 / LET’S BUILD SOMETHING MEANINGFUL', contactTitle:'What could we\nmake simpler?', contactIntro:'Tell me what you’re working on, what needs to change and where you want to go.',
+    contactLabel:'05 / LET’S BUILD SOMETHING MEANINGFUL', contactTitle:'What could we\nmake simpler?', contactIntro:'Tell me what product you want to improve and where you need to connect UX/UI, frontend and AI.',
     name:'Your name', email:'Your email', service:'How can I help?', message:'Tell me about your project', optional:'Select a service', submit:'Continue by email',
     formNote:'Your email app will open with your inquiry ready. Send it there to get in touch.', footer:'Intentional design. Meaningful experiences.', back:'Back to projects', challenge:'The challenge', solution:'The solution', impact:'The impact', overview:'PROJECT CONTEXT', next:'Next project', related:'Does your product face a similar challenge?', relatedCta:'Let’s talk about your project', resultNote:'Result documented in the original portfolio.',
     briefTitle:'Your inquiry is ready', copy:'Copy inquiry', copied:'Inquiry copied', download:'Download inquiry', briefHelp:'If your email app did not open, copy your inquiry and send it to hello@juancarvajal.site.',
   }
 };
+export const projectsEn = [
+  { title:'Analytics dashboard', shortDescription:'Real-time metrics for a sales team.', challenge:'Bring multiple data sources into one clear interface for weekly decisions.', solution:'I built modular widgets, advanced filters and comparison views with a focus on readability.', impact:'35% reduction in time spent manually analyzing reports.' },
+  { title:'E-commerce redesign', shortDescription:'A smoother mobile shopping journey.', challenge:'The checkout had high friction and low conversion on mid-range devices.', solution:'I simplified the steps, optimized asset loading and defined a scalable component pattern.', impact:'18% increase in mobile conversion over 3 months.' }
+];
+export const experienceEn = [
+  { period:'2022 – Present', summary:'Led the evolution of the design system and frontend architecture.', details:'Drove a progressive migration to reusable components, improving delivery speed and visual consistency. Coordinated a team of five developers and partnered with product to prioritize high-impact features.' },
+  { period:'2020 – 2022', summary:'Connected design and development through accessible, measurable prototypes.', details:'Built pattern libraries, ran usability tests and optimized critical flows. This led to a 20% reduction in form abandonment and improved customer satisfaction.' },
+  { period:'2018 – 2020', summary:'Developed websites and landing pages for startups and small businesses.', details:'Implemented JAMstack solutions, technical SEO and digital analytics for commerce and service projects. Several implementations scored over 90 in Lighthouse performance and accessibility.' }
+];

@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import screen from '../assets/projects/Disney_Handoff_03.png';
 const {lang='es'}=Astro.props;
 const es=lang==='es';
+const home=es?'/':'/en/';
 const chapters=es ? [
  ['Identidad','Menos fricción.','Más sentido.','Diseño experiencias que conectan lo que las personas necesitan con lo que tu negocio quiere lograr.','EXPERIENCE ARCHITECT'],
  ['Research','Escuchar primero.','Diseñar después.','Observar, preguntar y entender el contexto antes de decidir cómo debería funcionar un producto.','01 / ENTENDER'],
@@ -23,7 +24,8 @@ const chapters=es ? [
   <div class="stage-body">
    <div class="stage-copy">
     {chapters.map((c,i)=><div class="stage-chapter" data-chapter={i} hidden={i!==0}><span class="eyebrow stage-label"><i aria-hidden="true"></i>{c[4]}</span>{i===0?<h1>{c[1]}<br/><span>{c[2]}</span></h1>:<h2>{c[1]}<br/><span>{c[2]}</span></h2>}<p>{c[3]}</p></div>)}
-    <div class="hero-actions"><a class="button primary" href="#contact">{es?'Hablemos de tu proyecto':'Let’s talk about your project'} <span aria-hidden="true">↗</span></a><a class="text-link" href="#work">{es?'Explora mi trabajo':'Explore my work'} ↓</a></div>
+    <div class="hero-actions"><a class="button primary" href={home+'#contact'}>{es?'Hablemos de tu proyecto':'Let’s talk about your project'} <span aria-hidden="true">↗</span></a><a class="text-link" href={home+'#work'}>{es?'Explora mi trabajo':'Explore my work'} ↓</a></div>
+    <p class="stage-note"><a class="text-link" href={home+'design-system/'}>{es?'Ver sistema de diseño':'View design system'} ↗</a></p>
     <p class="stage-note">12+ {es?'años conectando diseño, personas y negocio.':'years connecting design, people and business.'}</p>
    </div>
    <div class="stage-object-area">

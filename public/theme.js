@@ -1,6 +1,6 @@
 (function () {
   function savedTheme() { try { return localStorage.getItem('theme'); } catch (_) { return null; } }
-  var theme = savedTheme() === 'dark' ? 'dark' : 'light';
+  var theme = savedTheme() === 'light' ? 'light' : 'dark';
   document.documentElement.dataset.theme = theme;
   window.initializeThemeSwitcher = function (id) {
     var button = document.getElementById(id);

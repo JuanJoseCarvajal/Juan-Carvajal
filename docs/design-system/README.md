@@ -8,12 +8,11 @@ violet `#7C40FF`, carbon `#161616`, white `#FFFFFF`.
 
 `public/tokens.css` is the source of truth for primitive/semantic colors, spacing,
 radii, fonts, focus and motion. `public/experience.css` applies those tokens to
-the interface. Light and dark themes use the same brand accents. Small orange
-text on white uses `#B72400`; large display lettering uses original orange.
+the interface. The tokens and experience styles are loaded only in the design-system and interactive experience routes, leaving the current portfolio and fullscreen navigation unchanged. Small orange text on white uses `#B72400`, with theme-aware accent colors for readable headings.
 
 Live component documentation is at `/design-system/` and `/en/design-system/`:
 color swatches, typography, button states, native disclosures, fields, spacing,
-radii and motion guidance. Both pages use the actual site styles.
+radii and motion guidance. Both pages use shared portfolio layout and dedicated tokens. The original interactive stage is available at `/experience/` and `/en/experience/` and linked from the homepage. This resolves conflicts with the newer fullscreen homepage without reverting its copy, CV, education, navigation, or project work.
 
 ## Reference patterns
 
@@ -25,9 +24,9 @@ These patterns are adapted to five portfolio chapters and a layered interface
 composition using the existing Disney project image. No reference code, 3D model,
 commerce flow, or product branding is included.
 
-- Desktop: native scrolling selects chapters; chapter buttons jump to their
+- Desktop (at least 1000px wide and 760px tall): native scrolling selects chapters; chapter buttons jump to their
   corresponding scroll position. No wheel interception or scroll lock.
-- Below 1000px: a normal document flow and explicit chapter buttons.
+- On smaller viewports: a normal document flow and explicit chapter buttons.
 - Object: drag or arrow keys to rotate; Home or Reset restores chapter pose.
 - Reduced motion: no scroll-driven chapter changes or animated transitions;
   chapter buttons and direct rotation remain functional.

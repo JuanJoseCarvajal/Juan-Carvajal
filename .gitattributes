@@ -3,3 +3,5 @@
 
 # Preserve the Hostinger snapshot byte-for-byte, including line endings.
 public/legacy/** -text
+
+*.pdf binary
