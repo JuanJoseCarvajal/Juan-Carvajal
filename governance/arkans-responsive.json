@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "pattern": "ARK-RWD-001",
+  "patternVersion": "1.0.0",
+  "sourceReview": "ArkansDS PR #19; reviewed locally in portfolio",
+  "framework": "React static HTML and TypeScript; no client hydration",
+  "astroMode": "strict",
+  "legacyAstroFindings": [],
+  "responsiveStatus": "automated-browser-pass-manual-pending",
+  "routeInventory": [
+    "/",
+    "/en/",
+    "/experience/",
+    "/en/experience/",
+    "/design-system/",
+    "/en/design-system/",
+    "/work/*/",
+    "/en/work/*/"
+  ],
+  "manualEvidence": [],
+  "automatedEvidence": {
+    "date": "2027-01-01",
+    "build": "pass",
+    "engine": "Chromium headless",
+    "viewports": 10,
+    "routes": 20,
+    "checks": 200,
+    "failures": 0,
+    "fonts": "offline system fallback; external font manual test pending",
+    "legacyFilesVerified": 95,
+    "scope": "mobile menu, case anchor, image viewer fit/zoom/close, next project, work anchor, chapter selector, design-system toggle, sampled legacy redirects"
+  }
+}

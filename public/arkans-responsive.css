@@ -1,0 +1,14 @@
+/* ARK-RWD-001 v1.0.0 — opt-in consumer layout recipe, not a generated token file.
+   Uses canonical global breakpoint.md (768px), not a new token contract. */
+[data-ark-reflow] { min-inline-size: 0; max-inline-size: 100%; overflow-wrap: anywhere; }
+[data-ark-flow] { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ark-space-4, 1rem); min-inline-size: 0; }
+[data-ark-flow] > * { min-inline-size: 0; max-inline-size: 100%; }
+[data-ark-flow="split"] { grid-template-columns: minmax(0, 1fr); }
+[data-ark-media] { display: block; min-inline-size: 0; max-inline-size: 100%; margin: 0; }
+[data-ark-media] :is(img, video, canvas, svg) { display: block; max-inline-size: 100%; block-size: auto; object-fit: contain; }
+img[data-ark-media], video[data-ark-media] { inline-size: 100%; block-size: auto; }
+[data-ark-scroll-region] { min-inline-size: 0; max-inline-size: 100%; overflow: auto; }
+[data-ark-dialog] { max-inline-size: calc(100% - 2 * var(--ark-space-4, 1rem)); max-block-size: 94dvh; }
+[data-ark-dialog] img { min-inline-size: 0; max-inline-size: 100%; block-size: auto; object-fit: contain; }
+@media (min-width: 768px) { [data-ark-flow="split"] { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { [data-ark-flow] { scroll-behavior: auto; } }

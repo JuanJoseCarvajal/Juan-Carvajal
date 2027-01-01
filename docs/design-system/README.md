@@ -24,7 +24,7 @@ These patterns are adapted to five portfolio chapters and a layered interface
 composition using the existing Disney project image. No reference code, 3D model,
 commerce flow, or product branding is included.
 
-- Desktop (at least 1000px wide and 760px tall): native scrolling selects chapters; chapter buttons jump to their
+- Desktop (at least 1024px wide and 760px tall): native scrolling selects chapters; chapter buttons jump to their
   corresponding scroll position. No wheel interception or scroll lock.
 - On smaller viewports: a normal document flow and explicit chapter buttons.
 - Object: drag or arrow keys to rotate; Home or Reset restores chapter pose.
@@ -42,3 +42,6 @@ Build with `npm run build`. Preserve the original Hostinger snapshot with
 `python3 scripts/verify-hostinger-archive.py --build`. Browser checks cover chapter
 selection, keyboard rotation/reset, responsive overflow, menu dismissal, theme
 persistence, reduced motion and bilingual component documentation.
+
+## ARK-RWD-001 · Responsive consumer pattern
+Uses the approved 640/768/1024/1280 CSS-pixel scale and the 10-case test matrix in `governance/responsive-contract.json`. Framework-neutral layout recipe in `public/arkans-responsive.css` (ArkansDS PR #19). Mobile and short viewports use natural scroll and display all seven work cards. Case-study headings and media stay in flow, sticky navigation uses its measured height, viewer images fit initially with explicit zoom/pan. React renders the shared templates at build time; no Astro active source, dependency or configuration. No new brand values or tokens.

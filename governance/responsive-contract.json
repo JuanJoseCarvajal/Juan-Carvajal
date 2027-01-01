@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "ARK-RWD-001",
+  "version": "1.0.0",
+  "status": "proposed-for-consumer-adoption",
+  "framework": "agnostic",
+  "breakpointsPx": {
+    "sm": 640,
+    "md": 768,
+    "lg": 1024,
+    "xl": 1280
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "height": 568
+    },
+    {
+      "width": 360,
+      "height": 800
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 430,
+      "height": 932
+    },
+    {
+      "width": 640,
+      "height": 900
+    },
+    {
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "width": 844,
+      "height": 390
+    },
+    {
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "criteria": {
+    "rootHorizontalOverflowPx": 1,
+    "flowOverlapTolerancePx": 1,
+    "touchTargetRecommendedPx": 44,
+    "initialMediaFitsContainer": true,
+    "zoom200AndReflow320Manual": true,
+    "keyboardFocusManual": true,
+    "rtlAndLocalizedLongText": true,
+    "reducedMotion": true
+  },
+  "dependencyPolicy": {
+    "newAstroDependencies": false,
+    "newAstroSourceFiles": false,
+    "existingAstro": "migration-required-before-framework-removal-is-claimed",
+    "allowedStacks": "Use approved existing consumer stack; static HTML/CSS/JS, React/Vite or Next.js where suited."
+  },
+  "evidence": {
+    "statuses": [
+      "pending",
+      "passed",
+      "failed",
+      "not-applicable",
+      "blocked"
+    ],
+    "requireRouteAndViewport": true,
+    "automatedIsNotAccessibilityCertification": true
+  }
+}
