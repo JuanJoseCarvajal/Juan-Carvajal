@@ -2,13 +2,15 @@
   const panels = [...document.querySelectorAll('[data-section]')];
   if (!panels.length) return;
   const main = document.getElementById('main');
-  document.documentElement.classList.add('fullpage-home');
+  const desktop = matchMedia('(min-width: 768px) and (min-height: 600px)');
+  const root = document.documentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let active = 0, lockedUntil = 0, wheelTotal = 0, lastWheel = 0;
   const track = document.querySelector('.project-stack');
   const slides = [...document.querySelectorAll('.project-card')];
   let slide = 0;
   const slideTo = (index, instant = false) => {
+    if (!desktop.matches) return;
     slide = Math.max(0, Math.min(slides.length - 1, index));
     track.style.setProperty('--slide', slide);
     slides.forEach((el, i) => { el.inert = i !== slide; el.setAttribute('aria-hidden', String(i !== slide)); });
@@ -40,6 +42,7 @@
     panels[index].querySelectorAll('.is-pending').forEach(el => el.classList.remove('is-pending'));
   };
   const go = (index, instant = false) => {
+    if (!desktop.matches) return;
     index = Math.max(0, Math.min(panels.length - 1, index));
     lockedUntil = performance.now() + (reduced.matches || instant ? 180 : 750);
     wheelTotal = 0;
@@ -47,12 +50,13 @@
     setActive(index);
   };
   main.addEventListener('scroll', () => {
+    if (!desktop.matches) return;
     let nearest = 0, distance = Infinity;
     panels.forEach((p, i) => { const d = Math.abs(p.getBoundingClientRect().top); if (d < distance) { distance = d; nearest = i; } });
     setActive(nearest);
   }, { passive: true });
   main.addEventListener('wheel', event => {
-    if (event.ctrlKey || document.querySelector('dialog[open]')) return;
+    if (!desktop.matches || event.ctrlKey || document.querySelector('dialog[open]')) return;
     if (!['work','education'].includes(panels[active].id) && Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
     const panel = panels[active];
     // Long sections remain readable before advancing to the next full screen.
@@ -81,6 +85,7 @@
     }
   }, { passive: false });
   document.addEventListener('click', event => {
+    if (!desktop.matches) return;
     const link = event.target.closest('a[href]');
     if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const url = new URL(link.href);
@@ -95,6 +100,7 @@
     history.replaceState(null, '', url.hash);
   });
   document.addEventListener('keydown', event => {
+    if (!desktop.matches) return;
     if (event.target.closest('input,textarea,select,button,summary,[contenteditable]') || document.querySelector('dialog[open]')) return;
     const panel = panels[active];
     if (panel.id === 'work' && ['ArrowRight','ArrowLeft'].includes(event.key)) { event.preventDefault(); slideTo(slide + (event.key==='ArrowRight'?1:-1)); return; }
@@ -105,6 +111,7 @@
     else if ((event.key === 'PageUp' || event.key === 'ArrowUp') && panel.scrollTop <= 2) { event.preventDefault(); go(active - 1); }
   });
   const fromHash = () => {
+    if (!desktop.matches) return;
     const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     const panel = target?.closest('[data-section]');
     go(panel ? panels.indexOf(panel) : 0, true);
@@ -112,7 +119,15 @@
     else if (panel && target !== panel) panel.scrollTop = target.offsetTop - panel.offsetTop;
   };
   addEventListener('hashchange', fromHash);
-  addEventListener('resize', () => go(active, true));
-  slideTo(0,true);
-  fromHash();
+  let mode;
+  const syncMode=()=>{
+    if(mode===desktop.matches)return;
+    mode=desktop.matches;
+    root.classList.toggle('fullpage-home',mode);
+    if(mode){slideTo(slide,true);fromHash();}
+    else {slides.forEach(el=>{el.inert=false;el.removeAttribute('aria-hidden');});track.style.removeProperty('--slide');document.querySelectorAll('.work-index a').forEach(a=>a.removeAttribute('aria-current'));document.querySelectorAll('.is-pending').forEach(el=>el.classList.remove('is-pending'));}
+  };
+  desktop.addEventListener('change',syncMode);
+  addEventListener('resize',()=>{if(desktop.matches)go(active,true);});
+  syncMode();
 })();

@@ -5,7 +5,7 @@ if (stage) {
  const controller = stage.querySelector<HTMLElement>('.object-controller')!;
  const object = stage.querySelector<HTMLElement>('.design-object')!;
  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
- const desktop = matchMedia('(min-width: 1000px) and (min-height: 760px)');
+ const desktop = matchMedia('(min-width: 1024px) and (min-height: 760px)');
  let active = 0, yaw = 0, pitch = 0, drag: {id:number;x:number;y:number}|null = null;
  const pose = () => {
   object.style.setProperty('--object-y', `${[-16,12,-24,0,16][active]+yaw}deg`);

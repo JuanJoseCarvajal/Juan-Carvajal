@@ -1,14 +1,25 @@
 {
-  "name": "astro-portfolio",
+  "name": "juan-carvajal-portfolio",
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview"
+    "dev": "npm run build && node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "test:responsive": "node tests/responsive.mjs",
+    "check:policy": "node scripts/check-arkans-policy.mjs"
   },
   "dependencies": {
-    "astro": "^4.16.10"
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1"
   }
 }
